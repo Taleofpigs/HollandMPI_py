@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "HollandMPI-py"
+version = "0.1.0"
+description = "A lightweight Python implementation of the Holland (1997) tropical cyclone maximum potential intensity framework."
+authors = [
+    {name = "Xinhui Wang"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "numba"
+]
+
+[tool.setuptools]
+packages = ["HollandMPI_py"]
+
+[tool.setuptools.package-dir]
+HollandMPI_py = "."

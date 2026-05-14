@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "HollandMPI_py: Python implementation of the Holland (1997) MPI framework"
+message: "If you use this software, please cite the archived Zenodo release."
+type: software
+authors:
+  - family-names: Wang
+    given-names: Xinhui
+year: 2026
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/Taleofpigs/HollandMPI_py"

@@ -4,6 +4,14 @@ A lightweight Python implementation of the Holland (1997) tropical cyclone maxim
 
 This repository contains the Holland (1997) MPI implementation developed for a manuscript comparing tropical cyclone MPI frameworks. In this study, MPI is represented by minimum central pressure (MCP).
 
+## Code attribution
+
+This repository contains the Python implementation used for the manuscript analysis.
+
+The Python implementation was developed by Xinhui Wang based on the Holland (1997) framework. An early MATLAB implementation of the Holland MPI calculation, provided by Neil J. Holbrook, informed the development of this Python version.
+
+If using this repository, please cite the archived Zenodo version and the associated manuscript.
+
 ## Installation
 
 Clone the repository:
@@ -92,6 +100,10 @@ Wang, X. (2026). HollandMPI_py: Python implementation of the Holland (1997) MPI 
 ```
 
 Please also cite the original Holland (1997) study.
+
+## Acknowledgments
+
+I thank Neil J. Holbrook for providing an early MATLAB implementation of the Holland MPI calculation, which informed the development of this Python package.
 
 ## Reference
 
